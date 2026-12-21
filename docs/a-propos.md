@@ -19,4 +19,4 @@ Les indicateurs Anki sont des observations personnelles, pas une mesure du nivea
 
 ## Médias et données
 
-Les schémas sont originaux. Les données publiées sont des statistiques agrégées sélectionnées pour illustrer la démarche. Les démonstrations animées des cartes sont fournies par l'auteur pour publication. Aucune collection Anki ni aucun historique brut n'est diffusé. Les médias doivent être diffusés uniquement lorsque les droits le permettent.
+Les schémas sont originaux. Les données publiées sont des statistiques agrégées sélectionnées pour illustrer la démarche. Les images, GIF et vidéos représentant des personnes sont présentés exclusivement à titre d’illustration de la démarche et du fonctionnement du projet. En dehors de ces démonstrations, aucun fichier média, aucune vidéo source ni aucune collection Anki ne sera mis à disposition ou distribué. La présentation de ces exemples ne vaut pas autorisation de réutilisation ou de redistribution. Aucun historique brut de révision n’est diffusé. Les médias ne peuvent être publiés que lorsque les droits le permettent.
