@@ -6,6 +6,8 @@ Espace éditorial public et pédagogique : mémoire, répétition espacée, rapp
 
 Site : https://ajnouri.github.io/lsf-learning-lab/
 
+- [Apprendre la LSF avec Anki : répétition espacée, rappel actif et mémorisation des signes](https://ajnouri.github.io/lsf-learning-lab/articles/01-anki-lsf/)
+
 ## Développer localement
 
 ```bash

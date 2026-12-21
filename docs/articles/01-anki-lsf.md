@@ -1,3 +1,8 @@
+---
+title: "Apprendre la LSF avec Anki — répétition espacée et mémorisation"
+description: "Découvrez une méthode personnelle pour mémoriser les signes LSF avec Anki, le rappel actif, la répétition espacée et les cartes vidéo, jusqu’à la communication."
+---
+
 # Apprendre la LSF avec Anki : de la mémorisation à la communication
 
 Depuis quelques mois, parallèlement à mes cours de langue des signes française (LSF), j'expérimente une méthode de travail qui s'appuie sur les mécanismes de la mémoire et sur un logiciel libre appelé Anki.

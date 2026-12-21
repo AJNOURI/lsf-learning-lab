@@ -1,5 +1,5 @@
 site_name: LSF Learning Lab
-site_description: Apprendre à apprendre la langue des signes française
+site_description: Apprendre la langue des signes française (LSF) avec Anki, la répétition espacée, le rappel actif et des méthodes de mémorisation.
 site_url: https://ajnouri.github.io/lsf-learning-lab/
 theme:
   name: material

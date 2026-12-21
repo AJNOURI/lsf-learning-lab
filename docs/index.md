@@ -1,4 +1,6 @@
 ---
+title: Apprendre la LSF — mémoire, Anki et communication
+description: "Un laboratoire personnel pour apprendre la langue des signes française : Anki, répétition espacée, rappel actif, mémorisation et pratique en contexte."
 hide:
   - navigation
   - toc

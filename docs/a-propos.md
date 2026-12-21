@@ -1,3 +1,8 @@
+---
+title: "À propos — démarche d’apprentissage de la LSF"
+description: "Découvrez LSF Learning Lab, un projet personnel d’apprentissage de la langue des signes française, de mémorisation et de communication en situation réelle."
+---
+
 # À propos
 
 LSF Learning Lab est un espace personnel de réflexion et de partage sur l’apprentissage de la langue des signes française (LSF).
