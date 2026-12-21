@@ -1,0 +1,32 @@
+site_name: LSF Learning Lab
+site_description: Apprendre à apprendre la langue des signes française
+site_url: https://ajnouri.github.io/lsf-learning-lab/
+theme:
+  name: material
+  language: fr
+  palette:
+    scheme: default
+    primary: custom
+    accent: custom
+  font: false
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.suggest
+    - search.highlight
+plugins:
+  - search:
+      lang: fr
+nav:
+  - Accueil: index.md
+  - Articles:
+      - Apprendre la LSF avec Anki: articles/01-anki-lsf.md
+  - À propos: a-propos.md
+extra_css:
+  - stylesheets/extra.css
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+copyright: LSF Learning Lab — Abdel
