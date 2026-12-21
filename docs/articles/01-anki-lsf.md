@@ -61,12 +61,27 @@ Je travaille dans les deux sens :
 
 **Du signe vers le concept — compréhension.** Anki me présente une séquence visuelle. Je dois en retrouver le sens avant de consulter la réponse.
 
-<div class="card-pair">
-<div class="recall-card"><span>Production</span><strong>Concept → signe</strong><p>Question : « lourd »</p><p>Je signe de mémoire, puis je consulte la vidéo de référence.</p></div>
-<div class="recall-card"><span>Compréhension</span><strong>Signe → concept</strong><p>Question : une séquence LSF</p><p>Je retrouve le sens, puis je vérifie ma réponse.</p></div>
+<div class="card-pair" markdown="1">
+
+<div class="recall-card" markdown="1">
+
+**Production : concept → signe**
+
+*Démonstration originale retirée lors du nettoyage de l’historique.*
+
 </div>
 
-*Figure 3 — Exemple pédagogique des deux directions de rappel. Aucune vidéo de tiers n’est reproduite.*
+<div class="recall-card" markdown="1">
+
+**Compréhension : signe → concept**
+
+*Démonstration originale retirée lors du nettoyage de l’historique.*
+
+</div>
+
+</div>
+
+*Figure 3 — Deux démonstrations animées de mes cartes Anki. Cliquez sur un GIF pour l'afficher en grand.*
 
 Après chaque réponse, j'évalue la facilité avec laquelle j'ai retrouvé l'information. Cette évaluation sert à déterminer le prochain intervalle de révision. La compréhension et la production peuvent ainsi suivre des rythmes différents.
 
@@ -138,6 +153,12 @@ Abdel
 
 ---
 
-Anki : https://apps.ankiweb.net/
+## Références
 
-Documentation FSRS : https://docs.ankiweb.net/deck-options.html#fsrs
+- Cepeda, N. J. et al. (2006). *Distributed Practice in Verbal Recall Tasks: A Review and Quantitative Synthesis.* Psychological Bulletin, 132(3), 354–380. [DOI](https://doi.org/10.1037/0033-2909.132.3.354)
+- Roediger, H. L. & Karpicke, J. D. (2006). *Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention.* Psychological Science, 17(3), 249–255. [DOI](https://doi.org/10.1111/j.1467-9280.2006.01693.x)
+- Dunlosky, J. et al. (2013). *Improving Students’ Learning With Effective Learning Techniques.* Psychological Science in the Public Interest, 14(1), 4–58. [DOI](https://doi.org/10.1177/1529100612453266)
+- Kang, S. H. K. (2016). *Spaced Repetition Promotes Efficient and Effective Learning.* Policy Insights from the Behavioral and Brain Sciences, 3(1), 12–19. [DOI](https://doi.org/10.1177/2372732215624708)
+- Kim, S. K. & Webb, S. (2022). *The Effects of Spaced Practice on Second Language Learning: A Meta-Analysis.* Language Learning, 72(1), 269–319. [DOI](https://doi.org/10.1111/lang.12479)
+
+**Outils :** [Anki](https://apps.ankiweb.net/) · [Documentation FSRS](https://docs.ankiweb.net/deck-options.html#fsrs)
