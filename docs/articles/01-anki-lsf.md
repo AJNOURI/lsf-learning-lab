@@ -67,7 +67,7 @@ Je travaille dans les deux sens :
 
 **Production : concept → signe**
 
-*Démonstration originale retirée lors du nettoyage de l’historique.*
+[![Démonstration animée d'une carte Anki : texte en question, GIF en réponse](../assets/text_to_video_optimized2.gif){ width="420" loading="lazy" }](../assets/text_to_video_optimized2.gif)
 
 </div>
 
@@ -75,7 +75,7 @@ Je travaille dans les deux sens :
 
 **Compréhension : signe → concept**
 
-*Démonstration originale retirée lors du nettoyage de l’historique.*
+[![Démonstration animée d'une carte Anki : GIF en question, texte en réponse](../assets/video_to_text_optimized2.gif){ width="420" loading="lazy" }](../assets/video_to_text_optimized2.gif)
 
 </div>
 
@@ -83,7 +83,7 @@ Je travaille dans les deux sens :
 
 *Figure 3 — Deux démonstrations animées de mes cartes Anki. Cliquez sur un GIF pour l'afficher en grand.*
 
-> **Note concernant les médias :** Les images, GIF et vidéos représentant des personnes sont présentés exclusivement à titre d’illustration de la démarche et du fonctionnement du projet. En dehors de ces démonstrations, aucun fichier média, aucune vidéo source ni aucune collection Anki ne sera mis à disposition ou distribué. La présentation de ces exemples ne vaut pas autorisation de réutilisation ou de redistribution.
+> **Note concernant les médias :** Les visages ont été volontairement floutés afin de limiter l’identification des personnes filmées et de respecter leur vie privée. L’objectif est uniquement de montrer le fonctionnement des cartes Anki, non de diffuser les vidéos d’origine. Les images, GIF et vidéos représentant des personnes sont présentés exclusivement à titre d’illustration de la démarche et du fonctionnement du projet. En dehors de ces démonstrations, aucun fichier média, aucune vidéo source ni aucune collection Anki ne sera mis à disposition ou distribué. La présentation de ces exemples ne vaut pas autorisation de réutilisation ou de redistribution.
 
 Après chaque réponse, j'évalue la facilité avec laquelle j'ai retrouvé l'information. Cette évaluation sert à déterminer le prochain intervalle de révision. La compréhension et la production peuvent ainsi suivre des rythmes différents.
 
