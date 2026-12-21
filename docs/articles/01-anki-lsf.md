@@ -88,6 +88,26 @@ Voici quelques chiffres de mon paquet Anki LSF, au 21 décembre 2026.
 
 *Figure 4 — Synthèse de mes statistiques personnelles Anki, au 21 décembre 2026. Les cartes comprennent notamment plusieurs directions de rappel et des phrases : leur nombre n'est donc pas celui des signes distincts. La rétention dépend aussi de mon autoévaluation et ne mesure pas mon niveau de LSF en conversation.*
 
+### Les données dans Anki
+
+Les quatre captures suivantes proviennent directement de mon paquet LSF. Elles sont recadrées pour ne conserver que les panneaux statistiques pertinents. Cliquez sur une image pour l'afficher en grand.
+
+[![Répartition des 2 960 cartes Anki, dont 1 490 matures et 1 049 inédites](../assets/anki-nombre-cartes.svg){ width="480" }](../assets/anki-nombre-cartes.svg)
+
+*Figure 5 — Répartition des cartes selon leur état.*
+
+[![Histogramme des intervalles de révision, intervalle médian de 3,75 mois](../assets/anki-intervalles.svg){ width="480" }](../assets/anki-intervalles.svg)
+
+*Figure 6 — Intervalles individuels de révision.*
+
+[![Tableau de rétention réelle : 83,8 % sur l'année passée et 87,8 % pour les cartes matures](../assets/anki-retention.svg){ width="480" }](../assets/anki-retention.svg)
+
+*Figure 7 — Rétention réelle, sur différentes périodes.*
+
+[![Activité de révision sur 31 jours : 1 637 révisions sur 19 jours travaillés](../assets/anki-revisions.svg){ width="480" }](../assets/anki-revisions.svg)
+
+*Figure 8 — Activité réelle de révision sur le dernier mois.*
+
 Ce qui m'intéresse dans ces chiffres n'est pas la performance pour elle-même, mais la possibilité de gérer une bibliothèque croissante en concentrant mes révisions sur les éléments qui en ont besoin.
 
 ## 6. Du vocabulaire à la communication
